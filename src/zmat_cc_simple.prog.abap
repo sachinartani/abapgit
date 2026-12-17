@@ -1,4 +1,3 @@
-﻿*&---------------------------------------------------------------------*
 *& Report ZMAT_CC_SIMPLE
 *&---------------------------------------------------------------------*
 *& Small material ALV with 6 objects from different clean core levels.
